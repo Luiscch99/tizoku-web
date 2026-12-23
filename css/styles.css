@@ -481,6 +481,7 @@ h1, h2, h3, p { margin: 0; }
 .pill:hover { background: var(--black); color: var(--floral); }
 .pill--red { background: var(--watermelon); }
 .pill--red:hover { background: var(--black); }
+.pill--azure { background: var(--azure); color: var(--floral); }
 
 /* ---------- Ubicaciones ---------- */
 .loc-list { display: grid; gap: 40px; }

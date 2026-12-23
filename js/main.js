@@ -40,6 +40,7 @@
   });
   $all("[data-social]").forEach(function (a) { a.href = C.social[a.getAttribute("data-social")] || "#"; });
   $all("[data-billing]").forEach(function (a) { a.href = C.billing; });
+  $all("[data-survey]").forEach(function (a) { a.href = C.survey; });
   var pdf = $("#menuPdf");
   if (pdf) pdf.href = C.menu.pdf;
   var year = $("#year");

@@ -38,6 +38,9 @@ window.TIZOKU = {
   // Portal de facturación
   billing: "https://facturacion.parrot.rest/tizoku",
 
+  // Encuesta de clientes (Google Forms)
+  survey: "https://forms.gle/x1Xnv19zDtyxtLC19",
+
   // Redes y reseñas
   social: {
     instagram: "https://www.instagram.com/tizokusushi/",
