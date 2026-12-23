@@ -483,6 +483,15 @@ h1, h2, h3, p { margin: 0; }
 .pill--red:hover { background: var(--black); }
 .pill--azure { background: var(--azure); color: var(--floral); }
 
+/* ---------- Encuesta: link del menú y franja bajo la cinta ---------- */
+.nav a.nav-survey { background: var(--azure); color: var(--floral); }
+.nav a.nav-survey:hover { background: var(--black); }
+@media (max-width: 859px) { .nav a.nav-survey { margin-top: 8px; border-bottom: 0; border-radius: 12px; text-align: center; } }
+.survey-band { background: var(--watermelon); color: var(--black); border-bottom: var(--line) solid var(--black); padding: 18px 0 22px; }
+.survey-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 24px; text-align: center; }
+.survey-row p { margin: 0; font-size: 1.1rem; }
+.survey-row strong { display: block; font-family: "Archivo Cond", "Arial Narrow", sans-serif; font-weight: 900; text-transform: uppercase; font-size: 1.7rem; line-height: 1; }
+
 /* ---------- Ubicaciones ---------- */
 .loc-list { display: grid; gap: 40px; }
 .loc { display: grid; gap: 22px; }
