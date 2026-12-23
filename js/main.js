@@ -49,6 +49,7 @@
   /* ---------- Botones de pedido ---------- */
   var orderGrid = $("#orderGrid");
   if (orderGrid) {
+    orderGrid.textContent = "";   // quita el respaldo escrito en el HTML
     // 1) Llamar  2) WhatsApp  3) Plataformas de delivery
     orderGrid.appendChild(h("a", { "class": "order order--call", href: "tel:" + C.phone.tel }, [
       icon("i-phone", "ico big-ico"),
@@ -158,6 +159,7 @@
   /* ---------- Ubicaciones ---------- */
   var locList = $("#locList");
   if (locList) {
+    locList.textContent = "";     // quita el respaldo escrito en el HTML
     C.locations.forEach(function (loc) {
       if (loc.soon) {
         var soonCard = h("div", { "class": "loc-card" }, [
